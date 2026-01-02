@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Office Employee Management System</title>
+
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+      body {
+        background-color: black;
+        color: white;
+      }
+
+      /* Optional: Make buttons more visible on black background */
+      .btn {
+        margin: 5px; /* spacing between buttons */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container mt-5">
+       <h1>Add An Employee </h1>
+       <hr>
+ <form action="/add_emp" method="post">
+    {% csrf_token %}
+  
+    <label for="first_name">First Name:</label><br>
+    <input type="text" id="first_name" name="first_name" required>
+    <hr>
+
+    <label for="last_name">Last Name:</label><br>
+    <input type="text" id="last_name" name="last_name" required>
+    <hr>
+
+    <label for="phone">Phone:</label><br>
+    <input type="number" id="phone" name="phone" required>
+    <hr>
+
+    <label for="salary">Salary:</label><br>
+    <input type="number" id="salary" name="salary" required>
+    <hr>
+
+    <label for="bonus">Bonus:</label><br>
+    <input type="number" id="bonus" name="bonus" required>
+    <hr>
+
+    <label for="dept">Department:</label><br>
+    <input type="number" id="dept" name="dept" required>
+    <hr>
+
+    <label for="role">Role:</label><br>
+    <input type="number" id="role" name="role" required>
+    <hr>
+
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+
+
+
+    
+    </div>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
